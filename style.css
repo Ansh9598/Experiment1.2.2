@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    background: #f9fafb;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.filter {
+    margin-bottom: 30px;
+}
+
+select {
+    padding: 10px;
+    font-size: 16px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.tag {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    margin-top: 10px;
+    color: white;
+    font-size: 14px;
+}
+
+.electronics {
+    background: #2563eb;
+}
+
+.clothing {
+    background: #60a5fa;
+}
